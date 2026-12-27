@@ -3,7 +3,7 @@
 Product builder based in Indonesia (UTC+7), open to remote work.
 Background in UI/UX design (2022-2025) and B2B retail operations.
 
-[Portfolio](https://portfolio-pied-three-12.vercel.app/) · [Email](mailto:arifizzulmujahid@gmail.com)
+[Portfolio](https://rifizul.xyz/) · [Email](mailto:arifizzulmujahid@gmail.com)
 
 #### Projects
 
